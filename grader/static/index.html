@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Final Project Grader</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Final Project Grader</h1>
+    <span class="hint">students.txt &rarr; click a name to clone, run, and check rubric</span>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <span>Students</span>
+        <button id="reload">reload</button>
+      </div>
+      <ul id="student-list"></ul>
+      <button id="stop">stop running app</button>
+    </aside>
+
+    <main>
+      <div id="status" class="status">Pick a student on the left.</div>
+
+      <section id="report" class="hidden">
+        <h2 id="report-title">Report</h2>
+
+        <h3>Code review</h3>
+        <ul id="review"></ul>
+
+        <h3>Rubric</h3>
+        <table id="rubric">
+          <thead>
+            <tr><th>Requirement</th><th>Status</th><th>Notes</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <h3>App</h3>
+        <div id="app-pane"></div>
+
+        <details>
+          <summary>Run log</summary>
+          <pre id="log"></pre>
+        </details>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

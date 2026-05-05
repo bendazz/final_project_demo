@@ -1,0 +1,3 @@
+# One GitHub URL per line. Lines starting with # are ignored.
+https://github.com/bendazz/warehouse_app
+https://github.com/bendazz/transformers_undergrad
